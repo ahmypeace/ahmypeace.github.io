@@ -326,7 +326,7 @@
     "href": "about.html#methods-research-practice",
     "title": "Amaka Peace Onebunne",
     "section": "Methods & Research Practice",
-    "text": "Methods & Research Practice\nMy research combines computational, qualitative, and mixed methods, depending on the questions I am asking. I work with text and network analysis, statistical modeling, computational experiments, AI evaluation, interviews, and discourse analysis.\nI primarily work in Python and R to build the datasets, code, and workflows my projects require, using tools like pandas, spaCy, scikit-learn, quanteda, Jupyter, Git, and GitHub. I also have experience with interviews, thematic analysis, discourse analysis, and human studies."
+    "text": "Methods & Research Practice\nMy research combines computational, qualitative, and mixed methods, depending on the questions I am asking. I work with text and network analysis, statistical modeling, computational experiments, AI evaluation, interviews, and discourse analysis.\nI primarily work in Python and R to build the datasets, code, and workflows my projects require, using tools like pandas, spaCy, scikit-learn, quanteda, Jupyter, Git, and GitHub. I also have experience with interviews, thematic analysis, discourse analysis, and human studies.\nMy course portfolios in NLP in R and GIS show the code and maps behind my text analysis and spatial work."
   },
   {
     "objectID": "about.html#beyond-research",
@@ -767,7 +767,7 @@
     "href": "about.html#what-im-building",
     "title": "Amaka Peace Onebunne",
     "section": "What I’m Building",
-    "text": "What I’m Building\n\nChota: A browser app for manual content analysis that lets you read each article PDF and code it on the same screen, then export the data to SPSS, Excel, CSV, R or Python. (Source on GitHub)\nGIS Lab Portfolio: A GIS lab portfolio made in ArcGIS Pro, with maps of drinking-water risk in Flint, schools near methane-producing landfills in Los Angeles, and a site search for a healthy food store in Philadelphia. (Source on GitHub)"
+    "text": "What I’m Building\n\nChota: A browser app for manual content analysis that lets you read each article PDF and code it on the same screen, then export the data to SPSS, Excel, CSV, R or Python. (Source on GitHub)"
   },
   {
     "objectID": "research.html#journalism",

@@ -84,13 +84,14 @@ These projects are at different stages, from published work and ongoing empirica
 ## What I'm Building
 
 * **[Chota](https://ahmypeace.github.io/Chota/):** A browser app for manual content analysis that lets you read each article PDF and code it on the same screen, then export the data to SPSS, Excel, CSV, R or Python. ([Source on GitHub](https://github.com/ahmypeace/Chota))
-* **[GIS Lab Portfolio](https://ahmypeace.github.io/gis-lab-report/):** A GIS lab portfolio made in ArcGIS Pro, with maps of drinking-water risk in Flint, schools near methane-producing landfills in Los Angeles, and a site search for a healthy food store in Philadelphia. ([Source on GitHub](https://github.com/ahmypeace/gis-lab-report))
 
 ## Methods & Research Practice
 
 My research combines computational, qualitative, and mixed methods, depending on the questions I am asking. I work with text and network analysis, statistical modeling, computational experiments, AI evaluation, interviews, and discourse analysis.
 
 I primarily work in Python and R to build the datasets, code, and workflows my projects require, using tools like pandas, spaCy, scikit-learn, quanteda, Jupyter, Git, and GitHub. I also have experience with interviews, thematic analysis, discourse analysis, and human studies.
+
+My course portfolios in [NLP in R](https://ahmypeace.github.io/CSD5730_NLP_R_Spring2026/) and [GIS](https://ahmypeace.github.io/gis-lab-report/) show the code and maps behind my text analysis and spatial work.
 
 
 ## Beyond Research
