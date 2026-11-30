@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Research in Conversation"
 page-layout: full
 toc: false
