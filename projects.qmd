@@ -8,8 +8,6 @@ title-block-banner: false
 ::: {.site-section .section-light .scholarship-page}
 ::: {.site-container}
 
-<p class="section-label">Projects</p>
-
 # Projects
 
 Course portfolios that show the code, maps, and analysis behind my text and spatial work.

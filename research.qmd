@@ -8,8 +8,6 @@ title-block-banner: false
 ::: {.site-section .section-light .scholarship-page .publications-page}
 ::: {.site-container}
 
-<p class="section-label">Research</p>
-
 # Research
 
 I study how emerging technologies, especially artificial intelligence, become part of the ways people communicate, produce knowledge, make decisions, and organize work. Much of this work focuses on Africa and the Global South, where many assumptions about technology, risk, and progress arrive from elsewhere.

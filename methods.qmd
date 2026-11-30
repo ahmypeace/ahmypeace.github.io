@@ -8,8 +8,6 @@ title-block-banner: false
 ::: {.site-section .section-light .scholarship-page}
 ::: {.site-container}
 
-<p class="section-label">Research Practice</p>
-
 # Methods
 
 I choose methods based on the question. Most of my projects pair computational analysis of large text collections with close qualitative reading, and some add statistical modeling, experiments, or spatial analysis.

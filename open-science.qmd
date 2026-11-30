@@ -8,8 +8,6 @@ title-block-banner: false
 ::: {.site-section .section-light .scholarship-page}
 ::: {.site-container}
 
-<p class="section-label">Open Research</p>
-
 # Open Science
 
 I share code, course work, and research tools where I can, so others can check and reuse them. Data and code from ongoing studies will follow as those projects are published.
