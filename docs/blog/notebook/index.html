@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -39,10 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-46941449b6866cdf6bbd6877005ab7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -151,6 +151,10 @@ ul.task-list li input[type="checkbox"] {
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-more">    
         <li>
+    <a class="dropdown-item" href="../../projects.html">
+ <span class="dropdown-text">Projects</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="../../talks.html">
  <span class="dropdown-text">Talks and Presentations</span></a>
   </li>  
@@ -206,69 +210,37 @@ Research Notebook
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
-
 document.addEventListener("DOMContentLoaded", function () {
-
   const revealElements = document.querySelectorAll(
-
     ".reveal-section, .research-card, .work-item"
-
   );
-
-
 
   if (!("IntersectionObserver" in window)) {
-
     revealElements.forEach(function (element) {
-
       element.classList.add("is-visible");
-
     });
-
     return;
-
   }
 
-
-
   const revealObserver = new IntersectionObserver(
-
     function (entries, observer) {
-
       entries.forEach(function (entry) {
-
         if (entry.isIntersecting) {
-
           entry.target.classList.add("is-visible");
-
           observer.unobserve(entry.target);
-
         }
-
       });
-
     },
-
     {
-
       threshold: 0.12,
-
       rootMargin: "0px 0px -45px 0px"
-
     }
-
   );
 
-
-
   revealElements.forEach(function (element) {
-
     revealObserver.observe(element);
-
   });
-
 });
-
 </script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {

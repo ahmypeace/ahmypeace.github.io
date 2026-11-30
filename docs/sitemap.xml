@@ -1,95 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ahmypeace.github.io/talks.html</loc>
-    <lastmod>2026-10-07T03:25:08.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/research.html</loc>
-    <lastmod>2026-11-26T21:18:11.488Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/publications.html</loc>
-    <lastmod>2026-10-07T03:25:08.466Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/news.html</loc>
-    <lastmod>2026-08-10T06:55:12.493Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/media.html</loc>
-    <lastmod>2026-08-10T07:23:46.611Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/futures_analysis.html</loc>
-    <lastmod>2026-07-16T04:13:44.002Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/notebook/index.html</loc>
-    <lastmod>2026-09-30T00:51:59.023Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/notebook/conference-notes.html</loc>
-    <lastmod>2026-09-30T00:51:59.023Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/essays/why-responsible-ai-needs-the-global-south.html</loc>
-    <lastmod>2026-09-30T01:08:26.786Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/essays/index.html</loc>
-    <lastmod>2026-09-30T00:51:59.023Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/commentary/were-building-it-do-we-know-why.html</loc>
-    <lastmod>2026-09-30T03:13:05.772Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/about.html</loc>
-    <lastmod>2026-11-30T18:30:30.283Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/commentary/index.html</loc>
-    <lastmod>2026-09-30T01:38:59.737Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/essays/ai-risk-is-a-communication-problem.html</loc>
-    <lastmod>2026-09-30T01:08:26.780Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/essays/journalism-after-generative-ai.html</loc>
-    <lastmod>2026-09-30T01:08:26.783Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/index.html</loc>
-    <lastmod>2026-09-30T01:49:11.215Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ahmypeace.github.io/blog/notebook/datasets.html</loc>
-    <lastmod>2026-09-02T03:03:48.137Z</lastmod>
+    <loc>https://ahmypeace.github.io/service.html</loc>
+    <lastmod>2026-11-26T20:10:32.023Z</lastmod>
   </url>
   <url>
     <loc>https://ahmypeace.github.io/contact.html</loc>
-    <lastmod>2026-07-17T04:05:50.915Z</lastmod>
+    <lastmod>2026-11-26T20:10:32.005Z</lastmod>
   </url>
   <url>
-    <loc>https://ahmypeace.github.io/index.html</loc>
-    <lastmod>2026-10-07T03:38:34.073Z</lastmod>
+    <loc>https://ahmypeace.github.io/news.html</loc>
+    <lastmod>2026-11-26T20:10:32.013Z</lastmod>
   </url>
   <url>
-    <loc>https://ahmypeace.github.io/methods.html</loc>
-    <lastmod>2026-11-26T21:18:19.969Z</lastmod>
+    <loc>https://ahmypeace.github.io/publications.html</loc>
+    <lastmod>2026-11-26T20:10:32.013Z</lastmod>
   </url>
   <url>
     <loc>https://ahmypeace.github.io/open-science.html</loc>
     <lastmod>2026-11-26T21:18:28.413Z</lastmod>
   </url>
   <url>
-    <loc>https://ahmypeace.github.io/rai-project.html</loc>
-    <lastmod>2026-07-16T04:13:44.037Z</lastmod>
+    <loc>https://ahmypeace.github.io/blog/notebook/index.html</loc>
+    <lastmod>2026-11-26T20:10:32.005Z</lastmod>
   </url>
   <url>
-    <loc>https://ahmypeace.github.io/service.html</loc>
-    <lastmod>2026-08-10T08:12:15.698Z</lastmod>
+    <loc>https://ahmypeace.github.io/blog/notebook/conference-notes.html</loc>
+    <lastmod>2026-11-26T20:10:32.005Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/blog/commentary/were-building-it-do-we-know-why.html</loc>
+    <lastmod>2026-11-26T20:10:32.004Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/blog/essays/why-responsible-ai-needs-the-global-south.html</loc>
+    <lastmod>2026-11-26T20:10:32.005Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/blog/essays/ai-risk-is-a-communication-problem.html</loc>
+    <lastmod>2026-11-26T20:10:32.004Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/projects.html</loc>
+    <lastmod>2026-11-30T19:01:48.245Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/rai-project.html</loc>
+    <lastmod>2026-11-26T20:10:32.023Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/futures_analysis.html</loc>
+    <lastmod>2026-11-26T20:10:32.013Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/research.html</loc>
+    <lastmod>2026-11-26T21:18:11.488Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/blog/essays/journalism-after-generative-ai.html</loc>
+    <lastmod>2026-11-26T20:10:32.005Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/blog/essays/index.html</loc>
+    <lastmod>2026-11-26T20:10:32.005Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/blog/index.html</loc>
+    <lastmod>2026-11-26T20:10:32.005Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/blog/commentary/index.html</loc>
+    <lastmod>2026-11-26T20:10:32.004Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/blog/notebook/datasets.html</loc>
+    <lastmod>2026-11-26T20:10:32.005Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/methods.html</loc>
+    <lastmod>2026-11-26T21:18:19.969Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/talks.html</loc>
+    <lastmod>2026-11-26T20:10:32.023Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/about.html</loc>
+    <lastmod>2026-11-30T18:30:30.283Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/index.html</loc>
+    <lastmod>2026-11-26T20:10:32.013Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmypeace.github.io/media.html</loc>
+    <lastmod>2026-11-26T20:10:32.013Z</lastmod>
   </url>
 </urlset>

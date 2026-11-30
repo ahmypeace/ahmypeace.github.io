@@ -1,0 +1,46 @@
+---
+title: "Projects"
+page-layout: full
+toc: false
+title-block-banner: false
+---
+
+::: {.site-section .section-light .scholarship-page}
+::: {.site-container}
+
+<p class="section-label">Projects</p>
+
+# Projects
+
+Course portfolios that show the code, maps, and analysis behind my text and spatial work.
+
+::: {.project-grid}
+
+::: {.project-card}
+
+<p class="project-meta">GIS · ArcGIS Pro · Temple University</p>
+
+### [GIS Lab Portfolio](https://ahmypeace.github.io/gis-lab-report/){target="_blank"}
+
+Maps from a semester of solving problems in a GIS framework. The featured work screens Flint for drinking-water risk, finds Los Angeles schools near methane-producing landfills, and searches Philadelphia for a site for a healthy food store.
+
+[Source on GitHub](https://github.com/ahmypeace/gis-lab-report){.project-source target="_blank"}
+
+:::
+
+::: {.project-card}
+
+<p class="project-meta">NLP · R · CSD5730, Spring 2026</p>
+
+### [NLP in R Portfolio](https://ahmypeace.github.io/CSD5730_NLP_R_Spring2026/){target="_blank"}
+
+Text analysis projects in R, from cleaning raw text to dictionary methods and semantic distance. The featured work tests for patterned gaslighting language and compares GloVe embeddings with human ratings of word meaning.
+
+[Source on GitHub](https://github.com/ahmypeace/CSD5730_NLP_R_Spring2026){.project-source target="_blank"}
+
+:::
+
+:::
+
+:::
+:::

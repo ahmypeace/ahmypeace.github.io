@@ -43,6 +43,9 @@ website:
 
       - text: "More"
         menu:
+          - text: "Projects"
+            href: projects.qmd
+
           - text: "Talks and Presentations"
             href: talks.qmd
 

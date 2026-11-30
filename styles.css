@@ -3910,3 +3910,81 @@ body:has(.writing-hero) main.content > hr {
     transform: none;
   }
 }
+
+/* Projects page */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.6rem, 3vw, 2.2rem);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(35, 31, 32, 0.06);
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(164, 30, 53, 0.35);
+  box-shadow: 0 14px 32px rgba(35, 31, 32, 0.1);
+}
+
+.project-card .project-meta {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.scholarship-page .project-card h3 {
+  margin: 0 0 1rem;
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 2.2vw, 1.8rem);
+  line-height: 1.15;
+}
+
+.project-card h3 a {
+  color: var(--temple-crimson);
+  text-decoration: none;
+}
+
+.project-card h3 a:hover {
+  color: var(--temple-crimson-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.project-card p {
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.project-card .project-source {
+  margin-top: auto;
+  color: var(--temple-crimson);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
