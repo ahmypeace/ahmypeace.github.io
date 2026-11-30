@@ -5,12 +5,7 @@ toc: false
 title-block-banner: false
 ---
 
-::: {.site-section .section-light .scholarship-page}
-::: {.site-container}
-
-<p class="section-label">Research in Conversation</p>
-
-# Talks & Presentations
+# Research in Conversation
 
 Invited talks, conference presentations, and academic outreach.
 
@@ -49,6 +44,3 @@ Onebunne, A. P. Invited research talk at *Intersections: An Interdisciplinary Re
 - **International Graduate Students’ Orientation** — Northern Illinois University.
 
 [View publications](publications.qmd){.hero-button .button-primary}
-
-:::
-:::
